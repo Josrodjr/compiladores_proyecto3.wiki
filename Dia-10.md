@@ -1,0 +1,4 @@
+# Funciones y el puntero a las mismas
+
+Debido a que ya sabia que iba a tener problemas con las funciones y el orden que se ejecutarian decidí desde el momento de generar el codigo intermedio realizar las funciones como sandwitches con palabras delimitadores `start func` y `end func` despues de la tag de la funcion. Lo primero que hice fue buscar entre las funciones del codigo la funcion de `main` ya que segun la definicion del proyecto esta es la funcion que raiz que deberia hacer la ejecucion del programa. Por lo tanto hice la busqueda y extraccion de las demas funciones de la funcion `main` la cual fue traducida a ASM de primero mientras las demas fueron colocadas al final de la lista de ejecucion, justo despues de la salida de programa para que solo fueran accesibles mediante a saltos hacia sus etiquetas.
+
